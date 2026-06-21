@@ -4,7 +4,7 @@ A minimal, low-contrast dark theme for **Visual Studio 2026** — built for long
 
 > This is a port of the original **Zero** theme by [AgitoReiKen](https://github.com/AgitoReiKen), updated to install and run on Visual Studio 2026. All original design credit goes to AgitoReiKen.
 
-![Zero theme preview](icon.png)
+![Zero theme Icon](icon.png)
 
 ## Features
 
@@ -59,3 +59,7 @@ This repository only repackages the original theme for compatibility with Visual
 ## License
 
 This port follows the license of the original Zero theme by AgitoReiKen. Please refer to the original project for licensing terms, and add a matching `LICENSE` file here before redistributing.
+
+## Overview
+
+![Zero Theme Preview](Screenshot.png)
